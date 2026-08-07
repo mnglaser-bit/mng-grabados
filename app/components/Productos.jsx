@@ -101,7 +101,7 @@ export default function Productos() {
 
 
                 <p className="text-black text-xl font-bold mt-4">
-                  ${producto.precio}
+                  ${Number(producto.precio).toLocaleString("es-AR")}
                 </p>
 
 
@@ -115,7 +115,8 @@ export default function Productos() {
                 <a
                   href={`https://wa.me/3442663411?text=Hola,%20quiero%20consultar%20por%20${producto.nombre}`}
                   target="_blank"
-                  className="inline-block mt-5 bg-[#14532D] text-white px-6 py-3 rounded-lg font-semibold"
+                  rel="noopener noreferrer"
+                  className="inline-block mt-5 bg-[#14532D] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#166534] transition"
                 >
                   Consultar WhatsApp
                 </a>
