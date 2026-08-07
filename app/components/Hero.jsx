@@ -7,7 +7,7 @@ export default function Hero() {
         <img
           src="/portada.jpg"
           alt="MNG Grabados Laser - productos personalizados"
-          className="w-full h-[750px] object-cover"
+          className="w-full h-[750px] object-cover object-center"
         />
 
 
